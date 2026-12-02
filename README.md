@@ -52,6 +52,7 @@ We welcome all high-quality websites! To add your site:
 | [Programmer Tools](https://zxhygq.com) | Developer Tools | Comprehensive utility toolbox for developers. |
 | [Calnexa](https://calnexa.com) | Everyday Tools | Free calculators for age, dates, business days, tips and more. |
 | [FarClock](https://farclock.com) | Time & Timezone | Precise time-difference lookup with DST-aware, per-timezone answers. |
+| [Botstest](https://botstest.com/) | Robotics & Embodied AI / 机器人与具身智能 | Robot model profiles, development resources, datasets, and learning roadmaps / 型号资料、开发资源、数据集与学习路线。 |
 | [Your Website Name] | Category | Your brief description here. |
 
 ---
