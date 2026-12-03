@@ -52,6 +52,7 @@ We welcome all high-quality websites! To add your site:
 | [Programmer Tools](https://zxhygq.com) | Developer Tools | Comprehensive utility toolbox for developers. |
 | [Calnexa](https://calnexa.com) | Everyday Tools | Free calculators for age, dates, business days, tips and more. |
 | [FarClock](https://farclock.com) | Time & Timezone | Precise time-difference lookup with DST-aware, per-timezone answers. |
+| [Orkas](https://orkas.ai/?source=gh_crabmen) | AI Productivity | Local-first desktop app that coordinates specialist agents around project files to draft reports, slides, websites, and videos. |
 | [Your Website Name] | Category | Your brief description here. |
 
 ---
