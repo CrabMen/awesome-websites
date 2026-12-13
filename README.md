@@ -8,6 +8,7 @@
 ## English
 
 ### 🎯 Project Purpose
+
 This repository is a curated list of high-quality websites, creative tools, and developer resources. The goal is to build a high-weight resource hub to improve SEO for quality sites and help developers discover useful tools.
 
 ### 🚀 Featured Site
@@ -53,6 +54,7 @@ We welcome all high-quality websites! To add your site:
 | [Calnexa](https://calnexa.com) | Everyday Tools | Free calculators for age, dates, business days, tips and more. |
 | [FarClock](https://farclock.com) | Time & Timezone | Precise time-difference lookup with DST-aware, per-timezone answers. |
 | [Your Website Name] | Category | Your brief description here. |
+| [ToolNest Zone](https://toolnestzone.com) | Online Tools & Calculators | Free browser-based tools and calculators; no sign-up required. |
 
 ---
 
