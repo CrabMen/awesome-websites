@@ -8,7 +8,6 @@
 ## English
 
 ### 🎯 Project Purpose
-
 This repository is a curated list of high-quality websites, creative tools, and developer resources. The goal is to build a high-weight resource hub to improve SEO for quality sites and help developers discover useful tools.
 
 ### 🚀 Featured Site
