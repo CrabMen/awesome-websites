@@ -53,6 +53,8 @@ We welcome all high-quality websites! To add your site:
 | [Calnexa](https://calnexa.com) | Everyday Tools | Free calculators for age, dates, business days, tips and more. |
 | [FarClock](https://farclock.com) | Time & Timezone | Precise time-difference lookup with DST-aware, per-timezone answers. |
 | [Your Website Name] | Category | Your brief description here. |
+| [SEOService.pk](https://www.seoservice.pk/seo-tools.html) | SEO Tools | 12 free SEO tools: audit, keyword density, word counter, meta tags, sitemap. Free, no sign-up. |
+
 
 ---
 
