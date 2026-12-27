@@ -52,6 +52,7 @@ We welcome all high-quality websites! To add your site:
 | [Programmer Tools](https://zxhygq.com) | Developer Tools | Comprehensive utility toolbox for developers. |
 | [Calnexa](https://calnexa.com) | Everyday Tools | Free calculators for age, dates, business days, tips and more. |
 | [FarClock](https://farclock.com) | Time & Timezone | Precise time-difference lookup with DST-aware, per-timezone answers. |
+| [LobbyClip](https://www.lobbyclip.com/) | AI Video / Creative Tools | Create Hotel Lobby-style duo clips from two photos; paid MP4 exports and a separate free PNG layout preview. |
 | [Your Website Name] | Category | Your brief description here. |
 
 ---
