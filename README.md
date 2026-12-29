@@ -49,6 +49,7 @@ We welcome all high-quality websites! To add your site:
 
 | Website Name / 网站名称 | Category / 分类 | Description / 描述 |
 | :--- | :--- | :--- |
+| [PassApprove](https://passapprove.com/) | Image Tools | Checks passport portrait framing locally in the browser. Checks and preview are free, with a one-time fee for clean exports. |
 | [Programmer Tools](https://zxhygq.com) | Developer Tools | Comprehensive utility toolbox for developers. |
 | [Calnexa](https://calnexa.com) | Everyday Tools | Free calculators for age, dates, business days, tips and more. |
 | [FarClock](https://farclock.com) | Time & Timezone | Precise time-difference lookup with DST-aware, per-timezone answers. |
