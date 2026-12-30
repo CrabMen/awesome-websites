@@ -52,6 +52,7 @@ We welcome all high-quality websites! To add your site:
 | [Programmer Tools](https://zxhygq.com) | Developer Tools | Comprehensive utility toolbox for developers. |
 | [Calnexa](https://calnexa.com) | Everyday Tools | Free calculators for age, dates, business days, tips and more. |
 | [FarClock](https://farclock.com) | Time & Timezone | Precise time-difference lookup with DST-aware, per-timezone answers. |
+| [Eat the Earth Guide](https://www.eattheearthguide.fyi/) | Game Companion Tools | Independent English/Chinese guide with a free 15-utensil calorie calculator and 20-flavor browser-local checklist. / 独立英中攻略，含免费15餐具卡路里计算器与20风味浏览器本地清单。 |
 | [Your Website Name] | Category | Your brief description here. |
 
 ---
